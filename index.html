@@ -45,7 +45,7 @@
 html{scroll-behavior:smooth;scroll-padding-top:74px;-webkit-text-size-adjust:100%}
 body{
   margin:0;background:var(--paper);color:var(--ink);
-  font-family:var(--jp);font-size:16px;line-height:1.9;
+  font-family:var(--jp);font-size:17.5px;line-height:1.9;
   font-feature-settings:"palt" 1;
 }
 img{max-width:100%;height:auto;display:block}
@@ -66,43 +66,44 @@ a:focus-visible,button:focus-visible{outline:2.5px solid var(--blue);outline-off
   width:26px;height:26px;border-radius:8px;background:var(--blue);color:#fff;
   display:grid;place-items:center;font:700 12px/1 var(--mono);letter-spacing:.02em;flex:none;
 }
-.brand b{font-size:14px;font-weight:800;letter-spacing:.01em;white-space:nowrap}
+.brand b{font-size:15px;font-weight:800;letter-spacing:.01em;white-space:nowrap}
 .chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin-left:auto;padding:4px 0;min-width:0}
 .chips::-webkit-scrollbar{display:none}
 .chips a{
-  flex:none;font-size:12.5px;font-weight:700;text-decoration:none;color:var(--muted);
+  flex:none;font-size:13.5px;font-weight:700;text-decoration:none;color:var(--muted);
   padding:5px 11px;border-radius:999px;border:1px solid var(--hair);background:var(--card);white-space:nowrap;
 }
 .chips a:hover{color:var(--blue);border-color:var(--blue-soft)}
 
 /* ---------- hero ---------- */
 .hero{padding:38px 0 30px}
-.eyebrow{font:700 11.5px/1 var(--mono);letter-spacing:.16em;color:var(--blue);text-transform:uppercase}
+.eyebrow{font:700 12.5px/1 var(--mono);letter-spacing:.16em;color:var(--blue);text-transform:uppercase}
 h1{
-  font-size:clamp(28px,7vw,42px);line-height:1.34;font-weight:800;letter-spacing:-.02em;
-  color:var(--navy);margin:14px 0 0;text-wrap:balance;
+  font-size:clamp(30px,7.8vw,44px);line-height:1.34;font-weight:800;letter-spacing:-.02em;
+  color:var(--navy);margin:14px 0 0;word-break:auto-phrase;
 }
-.lede{margin:16px 0 0;font-size:16.5px;color:var(--muted);max-width:34em}
+.lede{margin:16px 0 0;font-size:18.5px;color:var(--muted);max-width:34em}
 .meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
 .meta span{
-  font:700 12px/1 var(--mono);letter-spacing:.04em;color:var(--navy);
+  font:700 13px/1 var(--mono);letter-spacing:.04em;color:var(--navy);
   background:var(--sky);border-radius:999px;padding:7px 12px;
 }
 
 /* ---------- chapter ---------- */
 .chapter{padding:34px 0 8px;border-top:1px solid var(--hair)}
 .chapter:first-of-type{border-top:none}
-.ch-no{font:700 12px/1 var(--mono);letter-spacing:.14em;color:var(--blue)}
+.ch-no{font:700 13px/1 var(--mono);letter-spacing:.14em;color:var(--blue)}
 h2{
-  font-size:clamp(21px,4.6vw,27px);line-height:1.45;font-weight:800;letter-spacing:-.015em;
-  color:var(--navy);margin:10px 0 0;text-wrap:balance;
+  font-size:clamp(23px,5.4vw,29px);line-height:1.45;font-weight:800;letter-spacing:-.015em;
+  color:var(--navy);margin:10px 0 0;word-break:auto-phrase;
 }
 .ch-lede{margin:12px 0 0;color:var(--muted);max-width:34em}
 h3{
-  font-size:17.5px;line-height:1.6;font-weight:800;color:var(--navy);
-  margin:34px 0 0;letter-spacing:-.01em;text-wrap:balance;
+  font-size:20px;line-height:1.6;font-weight:800;color:var(--navy);
+  margin:34px 0 0;letter-spacing:-.01em;word-break:auto-phrase;
 }
 p{margin:12px 0 0;max-width:34em}
+.nb{display:inline-block}
 
 /* ---------- steps ---------- */
 .steps{list-style:none;margin:22px 0 0;padding:0;display:flex;flex-direction:column;gap:14px}
@@ -113,14 +114,14 @@ p{margin:12px 0 0;max-width:34em}
 }
 .step-body{min-width:0}
 .step-no{
-  display:inline-block;font:700 11.5px/1 var(--mono);letter-spacing:.1em;color:var(--blue);
+  display:inline-block;font:700 12.5px/1 var(--mono);letter-spacing:.1em;color:var(--blue);
   border:1.5px solid var(--blue-soft);border-radius:6px;padding:4px 7px;margin-bottom:10px;
 }
-.step-t{font-size:17px;font-weight:800;line-height:1.6;color:var(--ink);margin:0;letter-spacing:-.01em}
-.step p{font-size:14.5px;line-height:1.85;color:var(--muted);margin:8px 0 0}
+.step-t{font-size:19px;font-weight:800;line-height:1.6;color:var(--ink);margin:0;letter-spacing:-.01em;word-break:auto-phrase}
+.step p{font-size:16.5px;line-height:1.85;color:var(--muted);margin:8px 0 0}
 .tap{
   display:inline-flex;align-items:center;gap:6px;margin-top:12px;
-  font:700 12px/1 var(--mono);letter-spacing:.04em;color:var(--alert);
+  font:700 13px/1 var(--mono);letter-spacing:.04em;color:var(--alert);
   border:1.5px solid var(--alert);border-radius:5px;padding:5px 9px;
 }
 .shot{
@@ -137,14 +138,14 @@ p{margin:12px 0 0;max-width:34em}
 
 /* ---------- callouts ---------- */
 .note,.must,.linebox{
-  margin-top:18px;border-radius:12px;padding:15px 17px;font-size:14.5px;line-height:1.85;
+  margin-top:18px;border-radius:12px;padding:16px 18px;font-size:16.5px;line-height:1.85;
 }
 .note{background:var(--sky);color:var(--ink)}
 .must{background:var(--alert-bg);border-left:4px solid var(--alert);color:var(--ink)}
 .linebox{background:var(--line-bg);border-left:4px solid var(--line);color:var(--ink)}
 .note p,.must p,.linebox p{margin:6px 0 0;color:inherit;font-size:inherit;max-width:none}
 .tag{
-  display:block;font:700 11.5px/1 var(--mono);letter-spacing:.12em;margin-bottom:2px;
+  display:block;font:700 12.5px/1 var(--mono);letter-spacing:.12em;margin-bottom:2px;
 }
 .must .tag{color:var(--alert)}
 .linebox .tag{color:var(--line)}
@@ -159,29 +160,29 @@ p{margin:12px 0 0;max-width:34em}
 }
 .cyc-n{
   width:34px;height:34px;border-radius:10px;background:var(--blue);color:#fff;flex:none;
-  display:grid;place-items:center;font:700 15px/1 var(--mono);
+  display:grid;place-items:center;font:700 16px/1 var(--mono);
 }
-.cyc h4{margin:0;font-size:16.5px;font-weight:800;line-height:1.6;color:var(--navy);letter-spacing:-.01em}
-.cyc p{margin:0;font-size:14.5px;color:var(--muted);max-width:none}
+.cyc h4{margin:0;font-size:18.5px;font-weight:800;line-height:1.6;color:var(--navy);letter-spacing:-.01em}
+.cyc p{margin:0;font-size:16.5px;color:var(--muted);max-width:none}
 .cyc .report{
   margin-top:auto;padding-top:12px;border-top:1px dashed var(--hair);
-  font-size:13.5px;font-weight:700;color:var(--line);display:flex;gap:7px;align-items:flex-start;
+  font-size:15.5px;font-weight:700;color:var(--line);display:flex;gap:7px;align-items:flex-start;
 }
-.cyc .report::before{content:"LINE";font:700 10.5px/1.55 var(--mono);letter-spacing:.06em;background:var(--line);color:#062;border-radius:4px;padding:2px 5px;flex:none}
+.cyc .report::before{content:"LINE";font:700 11.5px/1.6 var(--mono);letter-spacing:.06em;background:var(--line);color:#062;border-radius:4px;padding:2px 5px;flex:none}
 .link-yt{
-  display:inline-block;margin-top:4px;font-size:13.5px;font-weight:700;word-break:break-all;
+  display:inline-block;margin-top:4px;font-size:15.5px;font-weight:700;word-break:break-all;
 }
 
 /* ---------- tables ---------- */
 .tbl-wrap{margin-top:18px;overflow-x:auto;border:1px solid var(--hair);border-radius:14px;background:var(--card)}
-table{border-collapse:collapse;width:100%;min-width:430px;font-size:14px}
+table{border-collapse:collapse;width:100%;min-width:430px;font-size:15.5px}
 caption{
-  text-align:left;font:700 12px/1 var(--mono);letter-spacing:.1em;color:var(--blue);
+  text-align:left;font:700 13px/1 var(--mono);letter-spacing:.1em;color:var(--blue);
   padding:14px 16px 0;
 }
 th,td{padding:9px 12px;text-align:center;border-bottom:1px solid var(--hair)}
 thead th{
-  font:700 12.5px/1.4 var(--jp);color:var(--muted);background:var(--sky);
+  font:700 13.5px/1.5 var(--jp);color:var(--muted);background:var(--sky);
   border-bottom:1px solid var(--hair);white-space:nowrap;
 }
 tbody th{text-align:left;font-weight:700;color:var(--ink);white-space:nowrap}
@@ -189,47 +190,47 @@ tbody tr:last-child th,tbody tr:last-child td{border-bottom:none}
 td{font-variant-numeric:tabular-nums;color:var(--ink)}
 td.no{color:var(--muted)}
 td.partial{color:var(--alert);font-weight:700}
-.legend{margin-top:10px;font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;gap:14px}
+.legend{margin-top:10px;font-size:14.5px;color:var(--muted);display:flex;flex-wrap:wrap;gap:14px}
 .legend b{color:var(--ink)}
 @media (max-width:540px){
   table{min-width:0}
-  th,td{padding:8px 5px;font-size:13px}
-  thead th{font-size:11px}
-  tbody th{font-size:13px}
+  th,td{padding:9px 5px;font-size:14.5px}
+  thead th{font-size:12.5px;white-space:normal}
+  tbody th{font-size:14.5px}
 }
 
 /* ---------- time / count cards ---------- */
 .times{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:10px}
 @media (min-width:700px){.times{grid-template-columns:repeat(3,1fr)}}
 .time{background:var(--card);border:1px solid var(--hair);border-radius:14px;padding:15px 17px}
-.time h4{margin:0 0 8px;font-size:15px;font-weight:800;color:var(--navy)}
-.time dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:13.5px}
-.time dt{font:700 11px/1.75 var(--mono);letter-spacing:.08em;color:var(--muted)}
+.time h4{margin:0 0 8px;font-size:16.5px;font-weight:800;color:var(--navy)}
+.time dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:15.5px}
+.time dt{font:700 12px/1.85 var(--mono);letter-spacing:.08em;color:var(--muted)}
 .time dd{margin:0;color:var(--ink);font-variant-numeric:tabular-nums}
 
 /* ---------- frequency examples ---------- */
 .exs{display:grid;gap:12px;margin-top:20px}
 @media (min-width:820px){.exs{grid-template-columns:repeat(3,1fr)}}
 .ex{background:var(--card);border:1px solid var(--hair);border-radius:16px;padding:18px;box-shadow:var(--shadow)}
-.ex h4{margin:0 0 14px;font:700 12px/1 var(--mono);letter-spacing:.12em;color:var(--blue)}
+.ex h4{margin:0 0 14px;font:700 13px/1 var(--mono);letter-spacing:.12em;color:var(--blue)}
 .ex section+section{margin-top:16px;padding-top:16px;border-top:1px solid var(--hair)}
-.ex h5{margin:0 0 8px;font-size:13.5px;font-weight:800;color:var(--navy)}
-.ex ul{margin:0;padding:0;list-style:none;font-size:13.5px;line-height:1.95;color:var(--muted)}
+.ex h5{margin:0 0 8px;font-size:15.5px;font-weight:800;color:var(--navy)}
+.ex ul{margin:0;padding:0;list-style:none;font-size:15.5px;line-height:1.95;color:var(--muted)}
 .ex li{break-inside:avoid}
 .ex li em{font-style:normal;color:var(--alert);font-weight:700}
-.ex .sum{margin-top:10px;font-size:13.5px;font-weight:700;color:var(--ink)}
-.ex .sum b{font:800 17px/1 var(--mono);color:var(--navy);letter-spacing:-.01em;margin:0 2px}
+.ex .sum{margin-top:10px;font-size:15.5px;font-weight:700;color:var(--ink)}
+.ex .sum b{font:800 19px/1 var(--mono);color:var(--navy);letter-spacing:-.01em;margin:0 2px}
 @media (max-width:819px){.ex ul{columns:2;column-gap:20px}}
 
 /* ---------- question chips ---------- */
 .qchips{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
 .qchips li{
   background:var(--sky);color:var(--navy);border-radius:999px;padding:8px 14px;
-  font-size:14px;font-weight:700;
+  font-size:15.5px;font-weight:700;
 }
 .shots-row{display:grid;gap:12px;margin-top:20px;grid-template-columns:repeat(auto-fit,minmax(160px,1fr))}
 .shots-row figure{margin:0}
-.shots-row figcaption{margin-top:8px;font-size:13px;font-weight:700;color:var(--muted);text-align:center;text-wrap:balance}
+.shots-row figcaption{margin-top:8px;font-size:14.5px;font-weight:700;color:var(--muted);text-align:center;text-wrap:balance}
 .shots-row figure.qr{max-width:150px;justify-self:start}
 .shots-row .shot{max-width:none}
 
@@ -237,15 +238,15 @@ td.partial{color:var(--alert);font-weight:700}
 .chats{display:grid;gap:14px;margin-top:20px}
 @media (min-width:820px){.chats{grid-template-columns:1fr 1fr}}
 .chat{background:var(--card);border:1px solid var(--hair);border-radius:16px;padding:18px;box-shadow:var(--shadow)}
-.chat h4{margin:0 0 14px;font-size:14.5px;font-weight:800;color:var(--navy)}
+.chat h4{margin:0 0 14px;font-size:16px;font-weight:800;color:var(--navy)}
 .msgs{display:flex;flex-direction:column;gap:10px}
-.msg{max-width:82%;font-size:14px;line-height:1.8;padding:10px 13px;border-radius:14px}
+.msg{max-width:84%;font-size:16px;line-height:1.85;padding:10px 13px;border-radius:14px}
 .msg.them{align-self:flex-start;background:var(--sky);color:var(--ink);border-bottom-left-radius:4px}
 .msg.us{align-self:flex-end;background:var(--line);color:#04361d;border-bottom-right-radius:4px;font-weight:500}
-.msg .who{display:block;font:700 10.5px/1 var(--mono);letter-spacing:.1em;opacity:.72;margin-bottom:5px}
+.msg .who{display:block;font:700 11.5px/1 var(--mono);letter-spacing:.1em;opacity:.72;margin-bottom:5px}
 
 /* ---------- footer ---------- */
-footer{margin-top:44px;border-top:1px solid var(--hair);padding:26px 0 56px;color:var(--muted);font-size:13.5px}
+footer{margin-top:44px;border-top:1px solid var(--hair);padding:26px 0 56px;color:var(--muted);font-size:15px}
 footer p{max-width:34em}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
 </style>
@@ -346,7 +347,7 @@ footer p{max-width:34em}
         <li class="step">
           <div class="step-body">
             <span class="step-no">STEP 7</span>
-            <p class="step-t">「ユーザーID」を押して、IDをLINEで先生に送る</p>
+            <p class="step-t"><span class="nb">「ユーザーID」を押して、</span><span class="nb">IDをLINEで先生に送る</span></p>
             <p>設定の中にある「ユーザーID」を開くと、あなた専用のIDが表示されます。これをコピーして、LINEで先生に送ってください。</p>
             <div class="must">
               <span class="tag">ここまで必ず</span>
@@ -419,7 +420,7 @@ footer p{max-width:34em}
       </div>
 
       <div class="narrow">
-        <h3>わからないところは、その場でAIに質問する</h3>
+        <h3><span class="nb">わからないところは、</span><span class="nb">その場でAIに質問する</span></h3>
         <p>解説を読んでもモヤモヤが残ったときは、解説画面からAIに直接聞けます。「なぜこの式になるのか」まで納得してから次に進みましょう。</p>
       </div>
 
@@ -510,7 +511,7 @@ footer p{max-width:34em}
         <li class="step plain">
           <div class="step-body">
             <span class="step-no">STEP 2</span>
-            <p class="step-t">パソコンでサイトを開き、ログインする</p>
+            <p class="step-t"><span class="nb">パソコンでサイトを開き、</span><span class="nb">ログインする</span></p>
             <p>AIナビスタのWebサイトを開き、画面下の「アカウントをお持ちの方 ログイン」から、スマホで登録したのと同じメールアドレスを入力します。</p>
             <p><a href="https://scanned.page/7usSmH" target="_blank" rel="noopener">パソコン版AIナビスタを開く</a>（下のQRコードからもアクセスできます）</p>
             <div class="shots-row" style="margin-top:16px">
@@ -532,10 +533,10 @@ footer p{max-width:34em}
     <section class="chapter" id="strategy">
       <div class="narrow">
         <p class="ch-no">05 / 06</p>
-        <h2>出題範囲を知って、力の入れどころを決める</h2>
+        <h2><span class="nb">出題範囲を知って、</span><span class="nb">力の入れどころを決める</span></h2>
         <p class="ch-lede">SPIは、受けるテスト形式によって出る単元が違います。まずは自分の形式の範囲を確認して、やらなくていい単元を切り分けましょう。</p>
 
-        <h3>自分のテスト形式の出題範囲を確認する</h3>
+        <h3><span class="nb">自分のテスト形式の</span><span class="nb">出題範囲を確認する</span></h3>
       </div>
 
       <div class="tbl-wrap">
